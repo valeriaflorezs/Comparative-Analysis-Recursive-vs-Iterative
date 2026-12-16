@@ -1,45 +1,37 @@
-# 🚀 Comparative Analysis: Recursive vs. Iterative (BFS vs. DFS)
+# Comparative Analysis: Recursive vs. Iterative (DFS vs. BFS)
 
-Este proyecto es una simulación interactiva desarrollada en **Processing** que tiene como objetivo principal la **demostración y análisis comparativo** de dos enfoques algorítmicos fundamentales: el **Método Iterativo (Búsqueda en Anchura / BFS)** y el **Método Recursivo (Búsqueda en Profundidad / DFS)**.
+**English** · [Español](README.es.md)
 
-Ambos métodos se aplican a un problema de **recorrido de matrices** (simulación de "explosión de burbujas"), permitiendo evaluar su rendimiento, consumo de memoria y elegancia de código.
+Interactive simulation in **Processing** that solves the same grid-traversal problem (a bubble-popping game) twice, once iteratively with breadth-first search and once recursively with depth-first search, and compares both approaches in a written report.
 
----
+## Overview
 
-## ✨ Valor Técnico y Algorítmico
+| Approach | Algorithm | Data structure | Conclusion from the report |
+|---|---|---|---|
+| Iterative | Breadth-first search (BFS) | Explicit queue (`int[][] cola`) | Uses less memory at run time |
+| Recursive | Depth-first search (DFS) | Implicit call stack | More readable and shorter code |
 
-El valor central del proyecto es la implementación directa y el estudio comparativo de los algoritmos de recorrido, detallado en la documentación adjunta.
+## Tech stack
 
-### Algoritmos Implementados
+Processing (Java-based `.pde` sketches)
 
-| Método | Algoritmo | Estructura de Datos Base | Conclusión Clave (Según Informe) |
-| :--- | :--- | :--- | :--- |
-| **Iterativo** | **Búsqueda en Anchura (BFS)** | **Cola (Queue):** Implementada con un arreglo (`int[][] cola`). | **Usa menos memoria** al ejecutar el programa. |
-| **Recursivo** | **Búsqueda en Profundidad (DFS)** | **Pila (Stack):** Implícita en la pila de llamadas de la función recursiva. | **Es más legible** y elegante a la vista (código más corto). |
+## Getting started
 
-## 💻 Tecnologías y Código Fuente
+Install the [Processing IDE](https://processing.org/download), then open either sketch:
 
-* **Lenguaje:** Processing (Java-like syntax, en archivos `.pde`).
-* **Archivos de Código:**
-    * [`ProyectoIterativo_KB_DC_VF.pde`](https://github.com/valeriaflorezs/Comparative-Analysis-Recursive-vs-Iterative/blob/main/ProyectoIterativo_KB_DC_VF.pde) : Contiene la implementación Iterativa (BFS).
-    * [`ProyectoRecursivo_KB_DC_VF.pde`](https://github.com/valeriaflorezs/Comparative-Analysis-Recursive-vs-Iterative/blob/main/ProyectoRecursivo_KB_DC_VF.pde) : Contiene la implementación Recursiva (DFS).
+- [`ProyectoIterativo_KB_DC_VF.pde`](ProyectoIterativo_KB_DC_VF.pde): iterative version (BFS)
+- [`ProyectoRecursivo_KB_DC_VF.pde`](ProyectoRecursivo_KB_DC_VF.pde): recursive version (DFS)
 
-### Ejecución Local
+A Windows build is also included (`Proyecto_KB_DC_VF.exe`).
 
-Para ejecutar este proyecto, necesitas el **Processing IDE**. Simplemente descarga el repositorio y abre cualquiera de los archivos `.pde` en el IDE para compilar y ejecutar la simulación.
+## Documentation
 
-## 📄 Documentación y Análisis
+- [Comparative report: iterative vs. recursive](Informe_Comparativo_KB_DC_VF.pdf) (Spanish)
+- [System manual](Manual_Sistema_KB_DC_VF.pdf) (Spanish)
+- [User manual](Manual_Usuario_KB_DC_VF.pdf) (Spanish)
 
-El principal valor académico de este proyecto se encuentra en los informes técnicos adjuntos, que detallan el proceso de diseño y la evaluación de rendimiento:
+## Authors
 
-* **[INFORME COMPARATIVO ITERATIVO VS. RECURSIVO (PDF)](https://github.com/valeriaflorezs/Comparative-Analysis-Recursive-vs-Iterative/blob/main/Informe_Comparativo_KB_DC_VF.pdf) **: Contiene la evaluación de carga computacional y la conclusión de la elegancia del código.
-* [Manual de Sistema (PDF)](https://github.com/valeriaflorezs/Comparative-Analysis-Recursive-vs-Iterative/blob/main/Manual_Sistema_KB_DC_VF.pdf)
-* [Manual de Usuario (PDF)](https://github.com/valeriaflorezs/Comparative-Analysis-Recursive-vs-Iterative/blob/main/Manual_Usuario_KB_DC_VF.pdf)
-
----
-
-## 👥 Creadores del Software
-
-* Katherin Barrera
-* David Casallas
-* **Valeria Florez**
+- **Valeria Florez Sarmiento** · [GitHub](https://github.com/valeriaflorezs)
+- Katherin Barrera López
+- David Casallas
